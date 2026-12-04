@@ -53,7 +53,10 @@ export async function fetchBirdeyeVolume(key: string, mint: string, fetcher: typ
   return parseBirdeyeVolume(raw, mint, now);
 }
 type VolumeRound = Omit<BirdeyeVolumeSnapshot, 'completedAt'> & { next: number; retries?: Record<string,number> };
-const CHUNK = 6;
+// A minute tick can check 16 mints sequentially at the existing request pace.
+// A 196-mint round needs 13 ticks, leaving time for skipped ticks and retries
+// inside the existing 20-minute window. Two writes per mint leave D1 headroom.
+const CHUNK = 16;
 const MAX_RETRIES = 2;
 // Private scheduled service only. Progress is durable and invisible to readers.
 // Reserve the whole pass before starting; a crash/failure cannot exceed its
