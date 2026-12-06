@@ -5,11 +5,11 @@
   "issuers": [
     {
       "issuer": "backpack",
-      "wallets": 658519,
+      "wallets": 658990,
       "tokens": 196,
       "registryHash": "4e3342490c10ed3b65b817a405feae3a4d0995e35fc9dd9a49983fffd7c557c3",
-      "startedAt": 1796461513138,
-      "checkedAt": 1796461959847
+      "startedAt": 1796547134123,
+      "checkedAt": 1796547581531
     },
     {
       "issuer": "xstocks",
