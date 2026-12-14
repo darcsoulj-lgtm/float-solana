@@ -1,23 +1,6 @@
 name: Backpack market collection
 on:
-  schedule:
-    - cron: '*/5 * * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/market/collect.ts'
-      - 'scripts/market/state.ts'
-      - 'scripts/market/publish.py'
-      - 'scripts/market/test_publish.py'
-      - 'scripts/market/publication-check.mjs'
-      - 'tests/market-publication.test.mjs'
-      - 'lib/pool-*.ts'
-      - 'lib/stock-pools.ts'
-      - 'lib/market-data.ts'
-      - 'lib/market-scheduler.ts'
-      - 'lib/backpack-registry.ts'
-      - '.github/workflows/market-data.yml'
 permissions:
   contents: read
 concurrency:

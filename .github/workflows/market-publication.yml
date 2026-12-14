@@ -1,9 +1,5 @@
 name: Public market publication check
 on:
-  workflow_run:
-    workflows: [Backpack market collection]
-    types: [completed]
-    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read

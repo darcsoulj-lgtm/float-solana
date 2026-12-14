@@ -1,15 +1,6 @@
 name: Daily stock-volume comparison
 on:
-  schedule:
-    - cron: '15 9 * * *'
-    - cron: '15 12 * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/stock-volume.yml'
-      - 'scripts/stock-volume/collect.py'
-      - 'scripts/stock-volume/test_collect.py'
 permissions:
   contents: read
   id-token: write
